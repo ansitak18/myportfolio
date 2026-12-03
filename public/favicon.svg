@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="16" fill="#FAF6EE" stroke="#161616" stroke-width="3"/>
+  <!-- Cat ears (black outer, off-white inner) -->
+  <path d="M14 26 L12 10 L26 20 Z" fill="#161616" stroke="#161616" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M15.5 23 L14.5 13.5 L22.5 19.5 Z" fill="#FAF6EE"/>
+  <path d="M50 26 L52 10 L38 20 Z" fill="#161616" stroke="#161616" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M48.5 23 L49.5 13.5 L41.5 19.5 Z" fill="#FAF6EE"/>
+  <!-- Cat head -->
+  <ellipse cx="32" cy="36" rx="19" ry="16" fill="#161616"/>
+  <!-- Round glasses -->
+  <circle cx="24" cy="35" r="6.5" fill="#FAF6EE" stroke="#E94D88" stroke-width="2.5"/>
+  <circle cx="40" cy="35" r="6.5" fill="#FAF6EE" stroke="#E94D88" stroke-width="2.5"/>
+  <line x1="30.5" y1="35" x2="33.5" y2="35" stroke="#E94D88" stroke-width="2.5"/>
+  <!-- Eyes -->
+  <circle cx="24.5" cy="35" r="2.2" fill="#161616"/>
+  <circle cx="40.5" cy="35" r="2.2" fill="#161616"/>
+  <!-- Cute pink nose -->
+  <path d="M30 41 L34 41 L32 43.5 Z" fill="#E94D88"/>
+</svg>
